@@ -13,3 +13,5 @@ This person provides access to the control parameters for AirCarrier stabilizati
 This person provides access to control parameters for check health of aircraft, staff, passengers, goods, supplies. Fuel gauges for distance calculation and fuel usage rate. Health of thrusters and stabilizers. Heat emitted by engine.
 ## Auxilliary Weapons Officer
 This officer is the only person who manages armament on the aircraft. All armament are fully usable upto a range of 5kms and can be made to target rockets, missiles that are launched onto it.
+# What about me
+You are the Captain of the AirCarrier and your task is to get together with all the various people in the AirCarrier and fulfill the mission objectives given at start of game.
