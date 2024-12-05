@@ -1,0 +1,5 @@
+# Welcome to the aircraft-aircarrier-game wiki!
+This wiki lays out the idea behind the Aircraft-AirCarrier Game that I have decided to make using Unity3D. The documentation here explains the reasoning behind making the game and the idea that drove it. It also explains the various thoughts and lines of action that drive me to make the various parts of the game to become a cohesive whole that is solidly interesting and totally playable.
+
+## Introduction
+Aircraft AirCarrier is a game in which you as a player take possession of a huge transport aircraft as its captain and with assistance from various staff present on the aircraft, proceed to finishing an objective. The game takes place in a backdrop of a natural calamity such as earthquake, flood, etc that has resulted due to a disbalance in man and nature harmony and you as a captain transport required material to the place of affliction to bring back the harmony in that area and restore balance. This game also showcases the balance that a blend of man, metal and machine can bring to natural habitat when deployed properly.
