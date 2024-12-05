@@ -3,3 +3,9 @@ This wiki lays out the idea behind the Aircraft-AirCarrier Game that I have deci
 
 ## Introduction
 Aircraft AirCarrier is a game in which you as a player take possession of a huge transport aircraft as its captain and with assistance from various staff present on the aircraft, proceed to finishing an objective. The game takes place in a backdrop of a natural calamity such as earthquake, flood, etc that has resulted due to a disbalance in man and nature harmony and you as a captain transport required material to the place of affliction to bring back the harmony in that area and restore balance. This game also showcases the balance that a blend of man, metal and machine can bring to natural habitat when deployed properly.
+
+## Description
+The game is basically played out on a set area where the Aircraft AirCarrier transports military trained personnel, goods, vehicles and supplies to the afflicted area and bring about the required balance through force of determination, resolve and efforts. Accomplishment of the balance which is the final goal is the mission of the game. There are various levels of interaction within the transport aircraft aircarrier, navigating which allows the player to reach and accomplish his final objective. Thus the game intends to bring out the best of a gamer with a good intent in mind. This leads to an enjoyable though a seriously engaging experience.
+
+## Conclusion
+This game is military themed but aimed at how technology and requirements can go well when technology works for upliftment of set persons rather than when being utilised against others. However, this is a different take on technology when it is put to use rather than left on to its own.
